@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maison Noir — A premium artisanal cafe serving handcrafted coffee, fresh pastries, and timeless ambiance." />
+  <title>Maison Noir — Artisan Cafe</title>
+
+  <!-- Google Fonts: Playfair Display (headings) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =================== NAVBAR =================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Maison Noir Home">
+        <span class="brand-mark">M</span>
+        <span class="brand-name">Maison Noir</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button
+        class="hamburger"
+        id="hamburgerBtn"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="sideMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =================== OFF-CANVAS MENU =================== -->
+  <div class="overlay" id="menuOverlay" aria-hidden="true"></div>
+
+  <aside
+    class="side-menu"
+    id="sideMenu"
+    aria-hidden="true"
+    aria-label="More navigation"
+  >
+    <div class="side-menu-header">
+      <span class="side-title">Explore</span>
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close menu">&times;</button>
+    </div>
+
+    <nav class="side-links" aria-label="Secondary">
+      <a href="#gallery" class="side-link" data-side-link>Gallery</a>
+      <a href="#reviews" class="side-link" data-side-link>Reviews</a>
+      <a href="#faq" class="side-link" data-side-link>FAQ</a>
+    </nav>
+
+    <div class="side-foot">
+      <p class="side-foot-title">Visit Us</p>
+      <p class="side-foot-text">128 Linden Avenue<br/>Open daily · 7am–9pm</p>
+    </div>
+  </aside>
+
+  <!-- =================== HERO =================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-content reveal">
+      <p class="eyebrow">— Est. 2014 · Handcrafted Daily</p>
+      <h1 class="hero-title">Maison Noir</h1>
+      <p class="hero-tagline">
+        A quiet corner of the city for slow mornings, single-origin coffee,
+        and pastries made from scratch.
+      </p>
+      <a href="#menu" class="btn btn-primary">
+        Explore Menu
+        <span class="btn-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- =================== MENU =================== -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center">— Our Menu</p>
+        <h2 class="section-title">Crafted with intention</h2>
+        <p class="section-sub">
+          Seasonal selections, sourced from small farms and roasters who care as much as we do.
+        </p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal">
+          <div class="menu-img">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+              alt="A hand-poured espresso with delicate crema in a small ceramic cup"
+              loading="lazy"
+              onerror="this.classList.add('img-fallback'); this.alt='Image unavailable';"
+            />
+          </div>
+          <div class="menu-body">
+            <div class="menu-row">
+              <h3 class="menu-name">Single-Origin Espresso</h3>
+              <span class="menu-price">$4.50</span>
+            </div>
+            <p class="menu-desc">Ethiopia Yirgacheffe · bright, floral, citrus.</p>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-img">
+            <img
+              src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80"
+              alt="Latte with delicate rosetta latte art on a wooden table"
+              loading="lazy"
+              onerror="this.classList.add('img-fallback'); this.alt='Image unavailable';"
+            />
+          </div>
+          <div class="menu-body">
+            <div class="menu-row">
+              <h3 class="menu-name">House Latte</h3>
+              <span class="menu-price">$5.25</span>
+            </div>
+            <p class="menu-desc">Velvety oat or whole milk, soft cocoa finish.</p>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-img">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+              alt="Iced cappuccino with frothy foam in a clear glass"
+              loading="lazy"
+              onerror="this.classList.add('img-fallback'); this.alt='Image unavailable';"
+            />
+          </div>
+          <div class="menu-body">
+            <div class="menu-row">
+              <h3 class="menu-name">Iced Cappuccino</h3>
+              <span class="menu-price">$5.75</span>
+            </div>
+            <p class="menu-desc">Slow-pulled shots over ice, silky cold foam.</p>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-img">
+            <img
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+              alt="Golden butter croissant on a linen napkin"
+              loading="lazy"
+              onerror="this.classList.add('img-fallback'); this.alt='Image unavailable';"
+            />
+          </div>
+          <div class="menu-body">
+            <div class="menu-row">
+              <h3 class="menu-name">Butter Croissant</h3>
+              <span class="menu-price">$4.00</span>
+            </div>
+            <p class="menu-desc">72-hour cold ferment · French butter, honest layers.</p>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-img">
+            <img
+              src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=800&q=80"
+              alt="Avocado toast with chili flakes on rustic sourdough"
+              loading="lazy"
+              onerror="this.classList.add('img-fallback'); this.alt='Image unavailable';"
+            />
+          </div>
+          <div class="menu-body">
+            <div class="menu-row">
+              <h3 class="menu-name">Avocado Sourdough</h3>
+              <span class="menu-price">$11.00</span>
+            </div>
+            <p class="menu-desc">Smashed avocado, lemon, chili crisp, sea salt.</p>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-img">
+            <img
+              src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80"
+              alt="A tray of three small matcha desserts dusted with powder"
+              loading="lazy"
+              onerror="this.classList.add('img-fallback'); this.alt='Image unavailable';"
+            />
+          </div>
+          <div class="menu-body">
+            <div class="menu-row">
+              <h3 class="menu-name">Matcha Tart</h3>
+              <span class="menu-price">$6.50</span>
+            </div>
+            <p class="menu-desc">Stone-ground Uji matcha · white chocolate ganache.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== ABOUT =================== -->
+  <section class="section section-about" id="about">
+    <div class="container about-grid">
+      <div class="about-img reveal">
+        <img
+          src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=900&q=80"
+          alt="Warm, sunlit interior of Maison Noir cafe with wooden tables"
+          loading="lazy"
+          onerror="this.classList.add('img-fallback'); this.alt='Image unavailable';"
+        />
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">— About Maison Noir</p>
+        <h2 class="section-title left">A small room.<br/>A big idea.</h2>
+        <p class="about-p">
+          Maison Noir began as a tiny corner shop with three stools and one
+          espresso machine. A decade later, we still believe the same thing:
+          good coffee is a quiet act of generosity, made for the people in
+          front of you.
+        </p>
+        <p class="about-p">
+          Every bean is roasted within forty miles of our door. Every pastry
+          is shaped by hand the morning you eat it. Nothing flashy — just
+          made well, served warmly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== GALLERY =================== -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center">— Inside Maison Noir</p>
+        <h2 class="section-title">Moments from the room</h2>
+        <p class="section-sub">A look at the everyday rhythm of our cafe.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80"
+            alt="Barista pouring milk into a latte"
+            loading="lazy"
+            onerror="this.classList.add('img-fallback');"
+          />
+        </figure>
+        <figure class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80"
+            alt="Pastries arranged in a glass display case"
+            loading="lazy"
+            onerror="this.classList.add('img-fallback');"
+          />
+        </figure>
+        <figure class="gallery-item tall reveal">
+          <img
+            src="https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=900&q=80"
+            alt="Cup of black coffee on a wooden tray with a book"
+            loading="lazy"
+            onerror="this.classList.add('img-fallback');"
+          />
+        </figure>
+        <figure class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+            alt="Customers chatting at a wooden cafe table"
+            loading="lazy"
+            onerror="this.classList.add('img-fallback');"
+          />
+        </figure>
+        <figure class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=900&q=80"
+            alt="Espresso machine in action with steam rising"
+            loading="lazy"
+            onerror="this.classList.add('img-fallback');"
+          />
+        </figure>
+        <figure class="gallery-item wide reveal">
+          <img
+            src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=1200&q=80"
+            alt="Wide view of the Maison Noir cafe counter at sunrise"
+            loading="lazy"
+            onerror="this.classList.add('img-fallback');"
+          />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== REVIEWS =================== -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center">— Kind Words</p>
+        <h2 class="section-title">From our regulars</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <blockquote class="review-card reveal">
+          <p class="review-text">
+            “The closest thing to a perfect morning I’ve found in this city.
+            Quiet, generous, beautifully made.”
+          </p>
+          <footer class="review-meta">
+            <span class="review-name">Amelia R.</span>
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="review-card reveal">
+          <p class="review-text">
+            “I’ve had a lot of espresso. This one made me put my phone down.
+            That’s rare.”
+          </p>
+          <footer class="review-meta">
+            <span class="review-name">Daniel K.</span>
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="review-card reveal">
+          <p class="review-text">
+            “The room feels like someone’s living room — but the coffee is
+            serious. Lovely combination.”
+          </p>
+          <footer class="review-meta">
+            <span class="review-name">Priya S.</span>
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== FAQ =================== -->
+  <section class="section" id="faq">
+    <div class="container container-narrow">
+      <div class="section-head reveal">
+        <p class="eyebrow center">— Frequently Asked</p>
+        <h2 class="section-title">Good to know</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>
+            <span>What are your hours?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-body">
+            We’re open every day from 7am to 9pm, including weekends and most holidays.
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>Do you take reservations?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-body">
+            We’re first-come, first-served for the cafe. For private events of 8+ guests,
+            please reach out through the contact section.
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>Is the cafe laptop-friendly?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-body">
+            On weekdays, yes — quietly. On weekends we ask guests to keep tables free
+            for conversation.
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>Do you offer non-dairy milk?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-body">
+            Always. Oat, almond, and soy are available at no extra charge.
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>Can I buy your beans?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-body">
+            Yes — whole-bean and ground bags are stocked at the counter, refreshed weekly.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CONTACT =================== -->
+  <section class="section section-contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">— Visit Us</p>
+        <h2 class="section-title left">Come say hello</h2>
+        <p class="contact-line">
+          <span class="contact-label">Address</span>
+          <span class="contact-value">128 Linden Avenue<br/>Brooklyn, NY 11201</span>
+        </p>
+        <p class="contact-line">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">(555) 010-2840</span>
+        </p>
+        <p class="contact-line">
+          <span class="contact-label">Hours</span>
+          <span class="contact-value">Open daily · 7am – 9pm</span>
+        </p>
+        <p class="contact-line">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">hello@maisonnoir.cafe</span>
+        </p>
+      </div>
+
+      <div class="contact-map reveal">
+        <iframe
+          title="Maison Noir cafe location on Google Maps"
+          src="https://www.google.com/maps?q=Brooklyn%20Bridge%20Park&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Maison Noir</p>
+      <p class="footer-text">© <span id="year"></span> Maison Noir Cafe. Made by hand.</p>
+    </div>
+  </footer>
+
+  <!-- =================== CHATBOT =================== -->
+  <button
+    class="chat-toggle"
+    id="chatToggle"
+    aria-label="Open chat assistant"
+    aria-expanded="false"
+    aria-controls="chatWindow"
+  >
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M12 2C6.48 2 2 6.03 2 11c0 2.7 1.36 5.12 3.5 6.74V22l4.13-2.27c.76.18 1.55.27 2.37.27 5.52 0 10-4.03 10-9S17.52 2 12 2z"
+      />
+    </svg>
+  </button>
+
+  <section
+    class="chat-window"
+    id="chatWindow"
+    role="dialog"
+    aria-label="Cafe Assistant chat"
+    aria-hidden="true"
+  >
+    <header class="chat-header">
+      <div class="chat-header-info">
+        <span class="chat-avatar" aria-hidden="true">M</span>
+        <div>
+          <p class="chat-title">Cafe Assistant</p>
+          <p class="chat-status"><span class="dot"></span> Online</p>
+        </div>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close chat">&times;</button>
+    </header>
+
+    <div class="chat-messages" id="chatMessages" aria-live="polite">
+      <!-- messages injected by JS -->
+    </div>
+
+    <form class="chat-input" id="chatForm" autocomplete="off">
+      <label for="chatInput" class="visually-hidden">Type your message</label>
+      <input
+        type="text"
+        id="chatInput"
+        placeholder="Ask about our menu, hours…"
+        aria-label="Type your message"
+      />
+      <button type="submit" class="chat-send" aria-label="Send message">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path fill="currentColor" d="M2 21l21-9L2 3v7l15 2-15 2z" />
+        </svg>
+      </button>
+    </form>
+  </section>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
